@@ -54,7 +54,7 @@
 <!-- 1. GitHub Stats Card -->
 <a href="#no-link">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Yuvraj-Singh-17&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true"
+    src="https://github-readme-stats-fast.vercel.app/api?username=Yuvraj-Singh-17&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true"
     alt="Yuvraj's GitHub Stats"
     width="100%"
   />
@@ -63,7 +63,7 @@
 <!-- 2. Most Used Languages Card -->
 <a href="#no-link">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvraj-Singh-17&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Yuvraj-Singh-17&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true"
     alt="Most Used Languages"
     width="100%"
   />
